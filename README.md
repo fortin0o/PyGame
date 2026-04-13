@@ -15,21 +15,6 @@ SYARAT SEBELUM MENJALANKAN
 1. Python (Versi 3.10 ke atas).
 2. Library Pygame (Cara install Pygame: pip install pygame).
 
-STRUKTUR FOLDER PROYEK
-📂 Proyek_Game
- ├── 📄 game.py
- └── 📂 resources
-      └── 📂 images
-           ├── dude.png
-           ├── grass.png
-           ├── castle.png
-           ├── bullet.png
-           ├── badguy.png
-           ├── healthbar.png
-           ├── health.png
-           ├── gameover.png
-           └── youwin.png
-
 CARA MENJALANKAN
 1. Buka Terminal atau Command Prompt di folder proyek.
 2. Install Pygame, ketik pada terminal: pip install pygame
